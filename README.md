@@ -63,7 +63,7 @@ Run every command below in **PowerShell**.
 
 ### 1. Clone the project
 
-The repository is private, so you need access to it on GitHub.
+The repository is public, so anyone can clone it.
 
 ```powershell
 git clone https://github.com/DevmanushRaky/imageupscaler.git C:\development\upscaler
