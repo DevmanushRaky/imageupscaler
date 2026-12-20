@@ -1,0 +1,11 @@
+# Python packages for the backend (Python 3.10–3.12).
+# Install torch first with the CUDA build (see README "Setup"), then:
+#   .venv\Scripts\python -m pip install -r requirements.txt
+spandrel==0.4.2
+pillow==13.0.0
+numpy==2.4.6
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+python-multipart==0.0.34
+google-genai==3.8.0
+python-dotenv==1.2.4

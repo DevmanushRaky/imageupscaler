@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pth
+test.png
+output.png
+web/node_modules/
+web/.next/
+
+assets/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# model weights folder (download separately, see README)
+weights/
+
+# OS / editor / logs
+*.log
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+.claude/
